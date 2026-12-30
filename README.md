@@ -5,6 +5,8 @@ An educational WAX / Antelope C++17 smart contract demonstrating **two-step time
 - **Status**: Educational example — **not deployed on WAX mainnet and not audited**.
 - **Existing WAX primitives first**: Never re-implement multisig signature aggregation inside a custom contract. Use WAX's native `eosio.msig` system contract and gate your contract's admin actions with a multisig-controlled `council` account.
 
+The stored grace is `259200` seconds. Because both ends execute, the inclusive count is `259201`. A fee of `1000` bps queues and `1001` does not. [WINDOW-PLUS-ONE.md](WINDOW-PLUS-ONE.md).
+
 ## Verified WAX Mainnet `eosio.msig` Actions
 
 Verified directly against the live `eosio.msig` ABI on WAX mainnet:
